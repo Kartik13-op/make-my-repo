@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security reports
+    url: https://github.com/Kartik13-op/make-my-repo/security/advisories/new
+    about: Report a security concern privately.

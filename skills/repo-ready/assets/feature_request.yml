@@ -1,0 +1,30 @@
+name: Feature request
+description: Suggest a change to the project.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: Describe the need the proposed change would address.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement
+      description: What limitation or user need led to this request?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: Describe the behavior you would like to see.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: What other approaches did you consider?
+    validations:
+      required: false
