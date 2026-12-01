@@ -1,6 +1,8 @@
 # make-my-repo
 
-make-my-repo is an open Agent Skill that prepares an existing codebase for a clear, accurate public release on GitHub. It inspects the project before writing and creates practical documentation, contribution guidance, governance files, and issue templates grounded in the repository's real behavior.
+make-my-repo is an open Agent Skill that prepares an existing codebase for a clear, accurate public release on GitHub. It inspects the project before writing and creates practical documentation, contribution guidance, and repository metadata rather than inventing details.
+
+![make-my-repo preview](docs/C833A073-578D-4807-90D8-D99447A0BB7C.png)
 
 ## Install
 
